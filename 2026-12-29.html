@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>창농타운 지원사업·창업 공고 (2026-12-29)</title>
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --surface: #F7F8F7;
+    --line: #EBEBEB;
+    --text: #191C1A;
+    --sub: #767C78;
+    --key: #1C6B45;
+    --key-bg: #EAF4EE;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", Pretendard, sans-serif; -webkit-tap-highlight-color: transparent; }
+  .wrap { max-width: 600px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; }
+  header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding: 14px 16px; display: flex; align-items: center; gap: 10px; }
+  .back { display: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 18px; align-items: center; justify-content: center; cursor: pointer; color: var(--text); }
+  .h-text { flex: 1; min-width: 0; }
+  .h-title { font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .h-count { font-size: 12px; color: var(--sub); margin-top: 2px; }
+  .meta-bar { padding: 12px 16px 6px; font-size: 13px; color: var(--sub); }
+  .list { display: flex; flex-direction: column; }
+  .row { width: 100%; text-align: left; background: var(--bg); border: 0; border-bottom: 1px solid var(--line); padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; font-family: inherit; }
+  .row:active { background: var(--surface); }
+  .row-main { flex: 1; min-width: 0; }
+  .row-title { font-size: 15.5px; font-weight: 600; color: var(--text); line-height: 1.4; word-break: keep-all; }
+  .row-sub { font-size: 13px; color: var(--sub); margin-top: 4px; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chev { font-size: 22px; color: #B2B7B4; font-weight: 300; line-height: 1; flex: 0 0 auto; }
+  .detail { display: none; padding: 18px 16px 36px; }
+  .d-card { background: var(--surface); border-radius: 16px; padding: 18px 16px; }
+  .d-title { font-size: 18px; font-weight: 800; line-height: 1.4; margin: 0 0 14px; word-break: keep-all; }
+  .d-list { display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; line-height: 1.6; color: var(--text); word-break: keep-all; }
+  .d-btn { display: block; margin-top: 18px; text-align: center; background: var(--key); color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 14px 16px; border-radius: 12px; }
+  .d-btn:active { opacity: .88; }
+  footer { margin-top: auto; padding: 20px 16px 28px; text-align: center; font-size: 12px; color: var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <button class="back" id="backBtn" onclick="goList()" type="button" aria-label="목록으로">‹</button>
+    <div class="h-text">
+      <div class="h-title" id="hTitle">📰 창농타운 지원사업·창업 공고</div>
+      <div class="h-count" id="hSub">10개 항목 · 2026-12-29</div>
+    </div>
+  </header>
+
+  <div id="listView">
+    <div class="meta-bar">2026-12-29 추천 공고 · 항목을 누르면 상세 내용과 신청 링크가 열립니다</div>
+    <div class="list">
+      <button class="row" onclick="openDetail(0)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 1. 2027 행안부형 마을기업 모집</div>    <div class="row-sub">전남광주통합특별시 (기업마당) · 2027.1.7(목) 18:00 — 접수 2026.12.24(목)~2027.1.7(목)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(1)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 3. 2027 글로벌 수출스타 참여기업 모집</div>    <div class="row-sub">산업통상부·대한무역투자진흥공사 (기업마당) · 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(2)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 4. 2027 K-수출스타 500 참여기업 모집</div>    <div class="row-sub">산업통상부·대한무역투자진흥공사 (기업마당) · 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(3)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 5. 2027 수출성장패키지 수출바우처 1차 모집</div>    <div class="row-sub">중소벤처기업부·중소벤처기업진흥공단 (기업마당) · 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(4)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 6. 2027 글로벌 강소기업 1,000+ 모집</div>    <div class="row-sub">중소벤처기업부·중소벤처기업진흥공단 (기업마당) · 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(5)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 7. 2027 청년 AI 첫 일자리 참여기업 모집</div>    <div class="row-sub">고용노동부·한국산업인력공단 (기업마당) · 2027.1.21(목) 18:00 — 접수 2027.1.6(수)~2027.1.21(목)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(6)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 9. 여수시 2027년 농촌진흥사업 신청</div>    <div class="row-sub">여수시 (기업마당) · 2027.2.10(수) 18:00 — 접수 2027.1.26(화)~2027.2.10(수)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(7)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 10. 2027 소상공인 지원사업 통합 공고</div>    <div class="row-sub">중소벤처기업부·소상공인시장진흥공단 (기업마당) · 사업별 상이 — 세부사업별 개별 공고 확인 (통합공고 신청기간 &#x27;추후 공지&#x27;)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(8)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 11. 2027 소상공인 정책자금 융자사업</div>    <div class="row-sub">중소벤처기업부·소상공인시장진흥공단 (중소벤처기업부) · 2027.1.4(월) 대리대출 · 1.11(월) 직접대출 · 1.26(화) 성장촉진자금 개시 — 마감일은 공고문 참조</div>  </div>  <span class="chev" aria-hidden="true">›</span></button><button class="row" onclick="openDetail(9)" type="button">  <div class="row-main">    <div class="row-title"><span class="leaf">🌱</span> 16. AI 바이오데이터·소재 신규과제 공모</div>    <div class="row-sub">해양수산부·해양수산과학기술진흥원 (기업마당) · 2027.2.1(월) 15:00 — 접수 2027.1.7(목)~2027.2.1(월)</div>  </div>  <span class="chev" aria-hidden="true">›</span></button>
+    </div>
+  </div>
+
+  <div id="detailView" class="detail">
+    <div class="d-card">
+      <h1 class="d-title" id="dTitle"></h1>
+      <div class="d-list" id="dList"></div>
+      <a class="d-btn" id="dLink" href="#" target="_blank" rel="noopener noreferrer">공고 원문 바로가기 ↗</a>
+    </div>
+  </div>
+
+  <footer>창농타운 카카오 채널 소식</footer>
+</div>
+<script>
+var DATA = [{"no": 1, "title": "2027 행안부형 마을기업 모집", "sub": "전남광주통합특별시 (기업마당) · 2027.1.7(목) 18:00 — 접수 2026.12.24(목)~2027.1.7(목)", "fields": ["📌 출처: 전남광주통합특별시 (기업마당)", "✅ 대상: 마을기업 지정요건(공동체성·공공성·기업성·지역성)을 갖추고 필수교육을 이수한 법인 (신규·재지정·고도화)", "💰 지원: 신규 5,000만원 · 재지정 3,000만원 · 고도화 2,000만원 (인건비·운영비·시설비·자산취득비)", "📅 마감: 2027.1.7(목) 18:00 — 접수 2026.12.24(목)~2027.1.7(목)", "📞 문의: 전남광주통합특별시 사회연대경제과 061-286-3742 (시군구 담당부서 별도 · 공고문 10p)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128556"}, {"no": 3, "title": "2027 글로벌 수출스타 참여기업 모집", "sub": "산업통상부·대한무역투자진흥공사 (기업마당) · 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)", "fields": ["📌 출처: 산업통상부·대한무역투자진흥공사 (기업마당)", "✅ 대상: 강소·중견기업 중 해외 직접마케팅 수요가 있는 기업 (내수중견·예비중견·중견기업)", "💰 지원: 매칭펀드형 사업비 기업당 최대 2억원 — 해외전시·고객행사·세일즈랩·인증 등 맞춤형 수출 마케팅 + 전담 수출전문위원", "📅 마감: 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)", "📞 문의: KOTRA 중견기업팀 02-3460-7228·7233·7238 (서류제출 시스템 NICE 02-3771-1086)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128558"}, {"no": 4, "title": "2027 K-수출스타 500 참여기업 모집", "sub": "산업통상부·대한무역투자진흥공사 (기업마당) · 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)", "fields": ["📌 출처: 산업통상부·대한무역투자진흥공사 (기업마당)", "✅ 대상: 연간 수출 1천만 불 진입·안착을 목표로 하는 유망 수출 중소·중견기업", "💰 지원: 매칭펀드형 사업비 기업당 최대 8억원 + 프리미엄 마케팅·수출금융·인증·지식재산권·기술컨설팅", "📅 마감: 2027.1.15(금) 18:00 — 접수 2026.12.28(월)~2027.1.15(금)", "📞 문의: K-수출스타 500 사무국 02-3274-9317·9319 (장기인증 트랙: KCL 해외인증지원팀 02-2102-2685)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128581"}, {"no": 5, "title": "2027 수출성장패키지 수출바우처 1차 모집", "sub": "중소벤처기업부·중소벤처기업진흥공단 (기업마당) · 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)", "fields": ["📌 출처: 중소벤처기업부·중소벤처기업진흥공단 (기업마당)", "✅ 대상: 중소기업기본법상 중소기업 — 일반 수출기업 / 글로벌 스케일업 500 / 수출재도전기업", "💰 지원: 수출바우처 — 수출단계별 기업당 연 50~120백만원(최대 5년) · 글로벌 스케일업 500은 트랙별 한도 100% 이내 추가(최대 240백만원)", "📅 마감: 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)", "📞 문의: 중소벤처기업진흥공단 055-752-8580 (수출성장패키지 일반 문의)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128582"}, {"no": 6, "title": "2027 글로벌 강소기업 1,000+ 모집", "sub": "중소벤처기업부·중소벤처기업진흥공단 (기업마당) · 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)", "fields": ["📌 출처: 중소벤처기업부·중소벤처기업진흥공단 (기업마당)", "✅ 대상: 2026년 수출실적 10만 불 이상인 수출 중소기업 (유망·성장·강소·강소+ 구분)", "💰 지원: 수출성장패키지·수출지원사업·수출보증·보험·금리·환거래 우대 (강소·강소+는 정책자금·R&D·지자체 연계)", "📅 마감: 2027.1.15(금) 17:00 — 접수 2026.12.30(수)~2027.1.15(금)", "📞 문의: 중소벤처기업진흥공단 055-752-8580"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128583"}, {"no": 7, "title": "2027 청년 AI 첫 일자리 참여기업 모집", "sub": "고용노동부·한국산업인력공단 (기업마당) · 2027.1.21(목) 18:00 — 접수 2027.1.6(수)~2027.1.21(목)", "fields": ["📌 출처: 고용노동부·한국산업인력공단 (기업마당)", "✅ 대상: 청년 AI 인재가 필요한 기업 — 청년이 AI 직무 숙련을 쌓을 AX 프로젝트·직무 제공, 유형별 규모 요건 충족", "💰 지원: 청년 1인당 월 최대 235만원 — 최저임금 수준 지원금 + 멘토수당", "📅 마감: 2027.1.21(목) 18:00 — 접수 2027.1.6(수)~2027.1.21(목)", "📞 문의: 한국산업인력공단 청년첫일자리지원추진단 052-714-8291·8292·8263"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128580"}, {"no": 9, "title": "여수시 2027년 농촌진흥사업 신청", "sub": "여수시 (기업마당) · 2027.2.10(수) 18:00 — 접수 2027.1.26(화)~2027.2.10(수)", "fields": ["📌 출처: 여수시 (기업마당)", "✅ 대상: 농업인·농업인단체·마을·농업법인 등", "💰 지원: 4개 분야 8개 사업, 2억 9천만원(보조 2억 7천만원·자부담 2천만원) — 농촌진흥·농업인육성·농촌자원·꽃도시팀", "📅 마감: 2027.2.10(수) 18:00 — 접수 2027.1.26(화)~2027.2.10(수)", "📞 문의: 여수시 농촌진흥과 061-659-4462 (접수: 농업기술센터·읍면 농업인상담소 / 팩스 061-659-5844)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128572"}, {"no": 10, "title": "2027 소상공인 지원사업 통합 공고", "sub": "중소벤처기업부·소상공인시장진흥공단 (기업마당) · 사업별 상이 — 세부사업별 개별 공고 확인 (통합공고 신청기간 '추후 공지')", "fields": ["📌 출처: 중소벤처기업부·소상공인시장진흥공단 (기업마당)", "✅ 대상: 예비창업자·소상공인·소공인·폐업 소상공인 (사업별 신청자격 상이)", "💰 지원: 7개 분야 25개 사업, 1조 311억원 규모 — 기업가형 육성·성장·소공인 특화·지역상권·디지털·경영부담 완화·재기 지원", "📅 마감: 사업별 상이 — 세부사업별 개별 공고 확인 (통합공고 신청기간 '추후 공지')", "📞 문의: 세부사업별 상이 — 소상공인시장진흥공단 통합콜센터 1533-0100 (공고문 사업별 문의처 참조)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128568"}, {"no": 11, "title": "2027 소상공인 정책자금 융자사업", "sub": "중소벤처기업부·소상공인시장진흥공단 (중소벤처기업부) · 2027.1.4(월) 대리대출 · 1.11(월) 직접대출 · 1.26(화) 성장촉진자금 개시 — 마감일은 공고문 참조", "fields": ["📌 출처: 중소벤처기업부·소상공인시장진흥공단 (중소벤처기업부)", "✅ 대상: 「소상공인기본법」 제2조 및 시행령 제3조의 소상공인", "💰 지원: 총 45,500억원 규모 — 기업당 운전자금 5억원 이내(시설자금 포함 시 10억원 이내) 융자 (성장촉진·경영안정·위기대응 등)", "📅 접수: 2027.1.4(월) 대리대출 · 1.11(월) 직접대출 · 1.26(화) 성장촉진자금 개시 — 마감일은 공고문 참조", "📞 문의: 소상공인통합콜센터 1533-0100 / 중소기업통합콜센터 1357"], "link": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073821&parentSeq=1073821"}, {"no": 16, "title": "AI 바이오데이터·소재 신규과제 공모", "sub": "해양수산부·해양수산과학기술진흥원 (기업마당) · 2027.2.1(월) 15:00 — 접수 2027.1.7(목)~2027.2.1(월)", "fields": ["📌 출처: 해양수산부·해양수산과학기술진흥원 (기업마당)", "✅ 대상: 연구기관·중소기업·비영리법인 등 (해양수산 연구개발사업 신청자격 충족)", "💰 지원: 4개 지정공모 과제 R&D — 정부지원연구개발비 과제별 최대 168.41억원(5년 이내) · 해양생명자원 성분분석·극한·극지 생명자원 탐사·바이오데이터 서비스", "📅 마감: 2027.2.1(월) 15:00 — 접수 2027.1.7(목)~2027.2.1(월)", "📞 문의: 해양수산부 해양수산생명자원과 051-773-5676 / 해양수산과학기술진흥원 생명환경팀 02-3460-0315 (IRIS 1877-2041)"], "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128576"}];
+function openDetail(i) {
+  var c = DATA[i];
+  document.getElementById("listView").style.display = "none";
+  document.getElementById("detailView").style.display = "block";
+  document.getElementById("backBtn").style.display = "flex";
+  document.getElementById("hTitle").textContent = c.no + ". " + c.title;
+  document.getElementById("hSub").textContent = c.sub;
+  document.getElementById("dTitle").textContent = "🌱 " + c.title;
+  var box = document.getElementById("dList");
+  box.innerHTML = "";
+  c.fields.forEach(function (f) {
+    var p = document.createElement("div");
+    p.textContent = f;
+    box.appendChild(p);
+  });
+  var a = document.getElementById("dLink");
+  a.href = c.link || "#";
+  window.scrollTo(0, 0);
+}
+function goList() {
+  document.getElementById("detailView").style.display = "none";
+  document.getElementById("listView").style.display = "block";
+  document.getElementById("backBtn").style.display = "none";
+  document.getElementById("hTitle").textContent = "📰 창농타운 지원사업·창업 공고";
+  document.getElementById("hSub").textContent = DATA.length + "개 항목 · 2026-12-29";
+}
+</script>
+</body>
+</html>
